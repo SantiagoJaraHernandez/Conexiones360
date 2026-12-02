@@ -1391,15 +1391,15 @@ export const flyers: FlyerPlan[] = [
       "Hola Conexiones360, quiero información del plan Murillo y Nevado del Ruiz",
   },
                 {
-    id: "AlumbradoMedellin-diciembre",
+    id: "Peregrinacionbuga-diciembre",
     mes: "diciembre",
     tipo: "terrestre",
-    titulo: "Alumbrado Navideño Medellín",
-    fechas: ["Diciembre 19 al 21"],
+    titulo: "Peregrinación a Buga",
+    fechas: ["Diciembre 27"],
     precio: 970000,
-    imagen: "/Diciembre2026/medellin.jpg",
+    imagen: "/Diciembre2026/peregrinacion.jpg",
     whatsappBase:
-      "Hola Conexiones360, quiero información del plan Alumbrado Medellín",
+      "Hola Conexiones360, quiero información del plan Peregrinación a Buga",
   },
                 {
     id: "boyaca-diciembre",
@@ -1411,5 +1411,16 @@ export const flyers: FlyerPlan[] = [
     imagen: "/Diciembre2026/boyaca.jpg",
     whatsappBase:
       "Hola Conexiones360, quiero información del plan Boyacá",
+  },
+                  {
+    id: "huilaland-diciembre",
+    mes: "diciembre",
+    tipo: "terrestre",
+    titulo: "Pasadia en Huilaland",
+    fechas: ["Diciembre 20, Diciembre 27"],
+    precio: 1290000,
+    imagen: "/Diciembre2026/huilaland.jpg",
+    whatsappBase:
+      "Hola Conexiones360, quiero información del plan Huilaland",
   },   
 ];
