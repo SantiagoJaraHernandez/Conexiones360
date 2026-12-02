@@ -169,7 +169,7 @@ export const flyers: FlyerPlan[] = [
       "Hola Conexiones360, quiero información del plan España",
   },
 // TERRESTRES 2026
-// ENERO
+// ENERO 2027
   {
     id: "ListadoCompleto-febrero",
     mes: "enero",
@@ -273,7 +273,7 @@ export const flyers: FlyerPlan[] = [
     tipo: "terrestre",
     titulo: "Villa de leyva y Zipaquirá",
     fechas: ["Enero 29 al 31"],
-    precio: 750000,
+    precio: 650000,
     imagen: "/Enero2027/boyaca.jpg",
     whatsappBase:
       "Hola Conexiones360, quiero información del plan Villa de leyva y Zipaquirá - Enero 2027",
