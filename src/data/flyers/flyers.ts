@@ -1418,7 +1418,7 @@ export const flyers: FlyerPlan[] = [
     tipo: "terrestre",
     titulo: "Pasadia en Huilaland",
     fechas: ["Diciembre 20, Diciembre 27"],
-    precio: 1290000,
+    precio: 190000,
     imagen: "/Diciembre2026/huilaland.jpg",
     whatsappBase:
       "Hola Conexiones360, quiero información del plan Huilaland",
